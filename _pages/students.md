@@ -11,6 +11,8 @@ wordpress_id: 3338
 ---
 
 
+  1. Xueyuan Liu, [Features and FPGA Acceleration for Radio Frequency Machine Learning](/assets/images/2026/11/xyliu26.pdf), PhD 2026.
+   
   1. Wenjie ZHOU, [Block Arithmetic Techniques for the Implementation of Deep Neural Networks](/assets/images/2025/12/wzhou25.pdf), PhD 2025.
    
   1. Carol Jingyi LI, [High-Speed Implementations of Spectral Correlation Analysis Techniques](/assets/images/2025/04/jyli25.pdf), PhD 2025.
