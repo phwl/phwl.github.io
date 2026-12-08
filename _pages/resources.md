@@ -18,6 +18,7 @@ wordpress_id: 4699
 # Writing 
 
 ## Reviews
+ * Ten Simple Rules for Writing a Literature Review: <https://pmc.ncbi.nlm.nih.gov/articles/PMC3715443/>
  * How to review conference papers: <https://www.markbernstein.org/elements/Reviewing.pdf>
  * How to perform a peer review: <https://authorservices.wiley.com/Reviewers/journal-reviewers/how-to-perform-a-peer-review/step-by-step-guide-to-reviewing-a-manuscript.html>
 
